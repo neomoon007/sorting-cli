@@ -1,0 +1,21 @@
+[project]
+name = "sorting-cli"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Marcos Ramires",email = "costamarcos404@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "argparse (>=1.4.0,<2.0.0)",
+    "pathlib (>=1.0.1,<2.0.0)",
+    "pytest (>=9.2.0,<10.0.0)"
+]
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

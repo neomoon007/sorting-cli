@@ -1,0 +1,67 @@
+CSE 111 Proposal for a Student Chosen Program
+
+    (This is a proposal. All proposals are written with our best
+    knowledge at the beginning of a project. As we progress from the
+    beginning to the end of a project, we gain more knowledge, and we
+    change some of our proposed ideas. This is part of completing any
+    project and is fine.  However, we still must write a proposal so
+    that our teachers or supervisors know what we intend to do. Please
+    answer each of the following questions to the best of your
+    knowledge.)
+
+1. What is the title of your program?
+
+Sorting CLI
+
+2. What real-world problem will your program address or help to solve?
+My program will help users organize their files and folder by batch renaming folders and files in a specific way.
+For example, if you have a project that has files with "ndy" written on the title (e.g: ndy_tasks, profile_ndy and etc...). Imagine you want to rename them using the same principle you use when you refactor a variable in VS Code by pressing F12, the refactor tool, it globally changes the variable name to a new one across the whole project, so why not do the same for files and folder names? I project aims to do just that.
+
+3. What will you learn from developing this program?
+- I will learn to parse arguments in Python like other CLI programs do. Like the "--help" flag, the "-rf" flag on the "rm" command in Unix systems, etc.
+- I will learn modify and manipulate the files and folders using Python.
+- I will learn how to use Regex to parse the wildcard file and folder names and how to organize them in batches for the batch renaming command.
+
+4. What Python modules will your program use?
+
+    (Some examples are: csv, datetime, functools, matplotlib, math,
+    pandas, pytest, random, requests, and tkinter.)
+
+- argparse # For parsing the arguments from the CLI to the program.
+- datetime # For getting the date and time from the system.
+- pathlib # For getting the file and folder names into the program.
+- pytest # For testing the application thoroughly.
+- re # For the regex part.
+- shutil # For running the renaming commands effectively.
+
+5. List the names of functions you will need?
+
+    (Remember that the most reusable functions don't get user input and
+    don't print results but instead have parameters and return a result.
+    Functions that get user input and print results are important and do
+    useful work but are not easily reusable.)
+
+    (Remember also that it's hard to test functions that get user input
+    and print results. It's easy to test functions that don't get user
+    input and don't print results but instead have parameters and return
+    a result. Therefore, you should write most of your program functions
+    to have parameters and return a result.)
+
+- parse_input: It will get the raw input from the terminal, say the user ran `python3 sorting_cli.py --rename "ndy" "don"`.
+Then it will parse the input into a list of strings.
+- validate_input: It will validate the input from parse_input function, if it isn't a valid input, it will print a formatted error to the user and stop the program.
+- dispatch_commands: It will call the different renaming functions depending on the input from the user, it will identify the command and call the appropriate function for that.
+- main: It will initialize the program and call the parse_input function.
+- get_file_names: It will get the file names for the program to process the command.
+- get_folder_names: It will get the folder names for the program to process the command.
+- build_rename_batch: It will create a list of dictionaries that have the file or folder name as key and file or folder path as value.
+- rename_formatted_batch: It will get the formatted list from build_rename_batch and it will execute the rename process for the folder that the program is running. If running a batch command, the program will ask the user for confirmation before executing it.
+
+6. List the names of the test functions you will write.
+- test_parse_input: It will test the parser with dummy input to assert that it separates correctly the input.
+- test_validate_input: It will test the validation function to see if it raises the proper error for each edge case.
+- test_dispatch_commands: It will check that it calls the right function depending on the input.
+- test_get_file_names: Test the file names and file paths are correct.
+- test_get_folder_names: Test the folder names and folder paths are correct.
+- test_build_rename_batch: Test that it goes through all the files and folders that need to be renamed, that the list is complete and accurate.
+- test_rename_formatted_batch: Test the global renaming execution on dummy files and folders.
