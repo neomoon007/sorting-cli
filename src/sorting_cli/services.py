@@ -4,13 +4,16 @@ from pathlib import Path
 def get_items(directory, recursive) -> list[Path]:
     if directory and recursive:
         items: list[Path] = [item for item in Path(".").rglob("*")]
-        print(items)
+        items.reverse()
     elif directory:
         items: list[Path] = [item for item in Path(".").iterdir()]
+        items.reverse()
     elif recursive:
         items: list[Path] = [item for item in Path(".").rglob("*") if item.is_file()]
+        items.reverse()
     else:
         items: list[Path] = [item for item in Path(".").iterdir() if item.is_file()]
+        items.reverse()
 
     return items
 
@@ -34,4 +37,7 @@ def rename_batch(items: list[dict], old, new):
         old_name = item_path.name
         new_name = old_name[:item_index] + new + old_name[item_index + old_length :]
 
-        item_path.rename(item_path.with_name(new_name))
+        if new_name:
+            item_path.rename(item_path.with_name(new_name))
+        else:
+            print(f'ERROR: "{old_name}" cannot be renamed to an empty name!')
