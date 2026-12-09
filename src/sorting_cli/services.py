@@ -19,10 +19,18 @@ def get_items(directory, recursive) -> list[Path]:
 
 
 def get_matches(items: list[Path], old) -> list[dict]:
+    if not old:
+        print('ERROR: "old" cannot be an empty name!')
+        return []
+
     processed_items = []
     for item in items:
         if item.name.find(old) != -1:
             processed_items.append({"path": item, "index": item.name.find(old)})
+
+    if not processed_items:
+        print(f'ERROR: No matches found for "{old}"!')
+        return []
 
     return processed_items
 
