@@ -15,16 +15,20 @@ doing any of the following:
     f. debugging your code
     g. any other activity that helped you complete your project
 
-=============Example====================
             Time Spent
    Date       (hours)   Description of Work
 ----------  ----------  -------------------------
-2021-12-03      2.5     Wrote two program functions and two test functions
-2021-12-03      .5      Watched video on 
-=============Example====================
-
-
-
-2. In Canvas, submit this completed text file, your Python program, your
-Python test file, and any project data files such as .txt and .csv files and
-link to video walkthrough if needed.
+2026-12-01      1.0     I was planning how to tackle the project, writing the proposal, also what functions would be needed. In the end I did some changes to the actual project, it ended up not being equal to the proposal.
+2026-12-01      0.5     I did the github repo setup + poetry/dependency installation locally. I like to use poetry over pip because it manages the virtual environments for me so it doesn't mess up the versions for each library that I use in each project.
+2026-12-01      1.5     I used W3Schools and Python docs to learn more about how to use argparse, pathlib, and other built-in functions as well.
+2026-12-01      2.0     Did the argparse initial configuration, tested running the program with different flags, no flags and etc...
+2026-12-01      0.5     I texted the teacher via Microsoft Teams to check that it was ok to use some of these libraries so the scope of the project was doable.
+2026-12-08      1.5     Went back to W3Schools to learn more about file manipulation, understand the object oriented filesystem in pathlib. I like that in python it all becomes objects, making it a lot easier to work with.
+2026-12-08      2.0     Changed my mind about services.py and changed from the original plan in proposal into the actual implementation, tested recursive command in dummy files.
+2026-12-08      0.5     I reversed the order in which the files are renamed, I checked that it starts with the current folder and moves deeper into subfolders, so after the program grabs all the files, I reverse the list before continuing to the next step. I did this because if I renamed a folder and then a file inside of that folder, the old folder name would throw an error, so I rename things inside first.
+2026-12-09      1.5     I downloaded project-report.txt, checked the rubric one more time, also took a look at monkeypatch and tmp_path that comes with pytest for the test suite and started building the tests.
+2026-12-09      1.5     Finished the test suite and made sure everything was working and all the tests passed.
+2026-12-09      0.5     Added some if statements to check that the program would run correctly, like for to check that the user does not just pass an empty "old" value
+2026-12-09      0.5     Finished the project report file.
+----------  ----------  -------------------------
+Total          13.5     hours
